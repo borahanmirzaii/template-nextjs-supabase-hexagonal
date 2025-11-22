@@ -1,5 +1,7 @@
 # Meta-Integrated Next.js Application
 
+![Template](https://img.shields.io/badge/template-frontend-blue?style=flat-square)
+
 > Next.js 14+ template with Hexagonal Architecture, Supabase backend, and Meta Developer SDK integration. Production-ready with TDD, CI/CD, and Docker support.
 
 ![Template](https://img.shields.io/badge/template-frontend-blue?style=flat-square)
